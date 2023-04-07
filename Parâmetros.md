@@ -1,3 +1,3 @@
-|Name| Type| Description| Default| Required|
-| --- | --- |
-|language | string| Define o idioma de saída| en-US | Não|
+| Name     | Type   | Description                         | Default | Required |
+|----------|--------|-------------------------------------|---------|----------|
+| language | string | Sets the output language            | en-US   | no       |
