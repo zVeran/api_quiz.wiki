@@ -1,1 +1,1 @@
-Welcome to the api_valorant wiki!
+Welcome to the API do Open Trivia DB - QUIZSTORM
